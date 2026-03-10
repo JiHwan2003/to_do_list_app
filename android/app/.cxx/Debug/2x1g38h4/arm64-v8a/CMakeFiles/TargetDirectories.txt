@@ -1,0 +1,2 @@
+/Users/kimjihwan/Desktop/to_do_application/android/app/.cxx/Debug/2x1g38h4/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/kimjihwan/Desktop/to_do_application/android/app/.cxx/Debug/2x1g38h4/arm64-v8a/CMakeFiles/rebuild_cache.dir
